@@ -71,7 +71,7 @@ dns_rfc2136_name = certbot
 # TSIG secret
 dns_rfc2136_secret = 9LwsqWeFOOXi3t1410VkeFLFV0l9YM9miFPZd4hNJCM=
 # TSIG algorithm
-dns_rfc2136_algorithm = HMAC-SHA512
+dns_rfc2136_algorithm = HMAC-SHA256
 ```
 
 ## Changes you need to make
